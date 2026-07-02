@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ผลงานทั้งหมด | ธนัตถ์ มีมาก</title>
+  <meta name="description" content="รวมผลงานและโปรเจกต์ทั้งหมดของธนัตถ์ มีมาก นักศึกษาสายเทคโนโลยี" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">TM<span>.</span>dev</a>
+      <ul class="nav-links">
+        <li><a href="index.html">หน้าแรก</a></li>
+        <li><a href="index.html#about">เกี่ยวกับฉัน</a></li>
+        <li><a href="index.html#skills">ทักษะ</a></li>
+        <li><a href="portfolio.html">ผลงาน</a></li>
+        <li><a href="competition.html">การแข่งขัน</a></li>
+        <li><a href="index.html#contact">ติดต่อ</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="เปิดเมนู">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">หน้าแรก</a> / ผลงาน</p>
+      <p class="eyebrow">Portfolio</p>
+      <h1>ผลงานทั้งหมด</h1>
+      <p>รวมโปรเจกต์และผลงานที่ผมได้ลงมือทำ ทั้งงานเดี่ยวและงานกลุ่ม ตั้งแต่เว็บไซต์ แอปพลิเคชัน ไปจนถึงงานออกแบบ</p>
+    </div>
+  </header>
+
+  <section class="section" style="border-top:none; padding-top:0;">
+    <div class="container">
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" data-filter="all">ทั้งหมด</button>
+        <button class="filter-btn" data-filter="web">เว็บไซต์</button>
+        <button class="filter-btn" data-filter="app">แอปพลิเคชัน</button>
+        <button class="filter-btn" data-filter="design">งานออกแบบ</button>
+        <button class="filter-btn" data-filter="other">อื่น ๆ</button>
+      </div>
+
+      <div class="grid-cards">
+        <div class="card reveal" data-category="web">
+          <div class="card-thumb">💻</div>
+          <div class="card-body">
+            <h3>เว็บไซต์ Portfolio ส่วนตัว</h3>
+            <p>เว็บไซต์นำเสนอผลงานส่วนตัว ออกแบบและพัฒนาตั้งแต่เริ่มต้นด้วย HTML, CSS และ JavaScript พร้อมดีไซน์ที่ทันสมัย</p>
+            <div class="card-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <div class="card-links">
+              <a href="#">ดูเว็บไซต์ →</a>
+              <a href="#">Source Code →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card reveal" data-category="web">
+          <div class="card-thumb">🛒</div>
+          <div class="card-body">
+            <h3>เว็บไซต์ร้านค้าออนไลน์ (ตัวอย่าง)</h3>
+            <p>โปรเจกต์ฝึกทำระบบเว็บไซต์ร้านค้าออนไลน์ขนาดเล็ก ครอบคลุมหน้าสินค้า ตะกร้าสินค้า และหน้าชำระเงิน</p>
+            <div class="card-tags"><span>HTML</span><span>CSS</span><span>PHP</span></div>
+            <div class="card-links">
+              <a href="#">ดูเว็บไซต์ →</a>
+              <a href="#">Source Code →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card reveal" data-category="app">
+          <div class="card-thumb">📱</div>
+          <div class="card-body">
+            <h3>แอปพลิเคชันจัดการงาน (To-Do App)</h3>
+            <p>แอปพลิเคชันช่วยจัดการงานประจำวัน เพิ่ม/ลบ/แก้ไขรายการ พร้อมระบบแจ้งเตือน</p>
+            <div class="card-tags"><span>Java</span><span>Android</span></div>
+            <div class="card-links">
+              <a href="#">รายละเอียด →</a>
+              <a href="#">Source Code →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card reveal" data-category="other">
+          <div class="card-thumb">🗄️</div>
+          <div class="card-body">
+            <h3>ระบบฐานข้อมูลจัดการข้อมูลนักเรียน</h3>
+            <p>โปรเจกต์วิชาฐานข้อมูล ออกแบบระบบจัดเก็บและสืบค้นข้อมูลนักเรียนด้วย SQL</p>
+            <div class="card-tags"><span>SQL</span><span>Database Design</span></div>
+            <div class="card-links">
+              <a href="#">รายละเอียด →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card reveal" data-category="design">
+          <div class="card-thumb">🎨</div>
+          <div class="card-body">
+            <h3>ออกแบบ UI/UX แอปพลิเคชัน</h3>
+            <p>ออกแบบหน้าตาแอปพลิเคชันตัวอย่างด้วย Figma ตั้งแต่ Wireframe จนถึง Prototype</p>
+            <div class="card-tags"><span>Figma</span><span>UI/UX</span></div>
+            <div class="card-links">
+              <a href="#">ดู Prototype →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card reveal" data-category="design">
+          <div class="card-thumb">🖼️</div>
+          <div class="card-body">
+            <h3>งานออกแบบกราฟิก / Poster</h3>
+            <p>ผลงานออกแบบสื่อกราฟิกสำหรับกิจกรรมและโครงการต่าง ๆ ของสถาบัน</p>
+            <div class="card-tags"><span>Canva</span><span>Graphic Design</span></div>
+            <div class="card-links">
+              <a href="#">ดูผลงาน →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="form-note reveal" style="margin-top:2.5rem; text-align:center;">
+        ผลงานเพิ่มเติมสามารถดูได้ที่
+        <a href="https://drive.google.com/drive/folders/1wPR246CbBHSWJXt6bJeEN-ILaXoAk96-?usp=drive_link" target="_blank" style="color:var(--accent); font-weight:700;">Google Drive</a>
+      </p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-socials">
+        <a class="footer-icon" href="mailto:tanatmeemark@gmail.com" title="Email">✉️</a>
+        <a class="footer-icon" href="https://github.com/tanat53" target="_blank" rel="noopener" title="GitHub">🐙</a>
+        <a class="footer-icon" href="https://drive.google.com/drive/folders/1wPR246CbBHSWJXt6bJeEN-ILaXoAk96-?usp=drive_link" target="_blank" rel="noopener" title="Google Drive">📁</a>
+      </div>
+      <p>&copy; <span data-year></span> ธนัตถ์ มีมาก — สร้างด้วย HTML, CSS และ JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
