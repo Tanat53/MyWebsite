@@ -3,153 +3,267 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>พอร์ตฟอลิโอของฉัน</title>
-  <style>
-    :root {
-      --primary: #3674B5;
-      --secondary: #578FCA;
-      --accent: #FADA7A;
-      --light-bg: #F5F0CD;
-    }
-
-    * {
-      box-sizing: border-box;
-      scroll-behavior: smooth;
-    }
-
-    body {
-      background-image: url('background-869586_1920.png');
-      background-size: cover; /* หรือ 'contain' หรือ 'auto' ตามลักษณะภาพ */
-     background-repeat: no-repeat;
-     background-attachment: fixed;
-     background-position: center;
-    }
-
-    header {
-      background: var(--primary);
-      color: white;
-      padding: 2.5rem;
-      text-align: center;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-      transition: background 0.4s ease;
-      border-bottom: 4px solid var(--accent);
-    }
-    nav {
-      margin-top: 1rem;
-    }
-    nav a {
-      margin: 0 1rem;
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: bold;
-      transition: color 0.3s, transform 0.3s;
-      padding: 0.5rem 0.75rem;
-      border-radius: 5px;
-    }
-    nav a:hover {
-      color: white;
-      background-color: var(--secondary);
-      transform: translateY(-2px);
-    }
-    section {
-      padding: 4rem 2rem;
-      max-width: 900px;
-      margin: auto;
-      background: white;
-      border-radius: 16px;
-      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
-      margin-top: 2rem;
-      transition: transform 0.3s, box-shadow 0.3s;
-      border: 2px solid var(--accent);
-    }
-    section:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 24px rgba(0,0,0,0.12);
-    }
-    section h2 {
-      color: var(--primary);
-      border-left: 5px solid var(--accent);
-      padding-left: 1rem;
-      margin-bottom: 1rem;
-    }
-    footer {
-      background: var(--secondary);
-      color: white;
-      text-align: center;
-      padding: 1.5rem;
-      margin-top: 3rem;
-      border-top: 4px solid var(--accent);
-      transition: background 0.4s ease;
-    }
-    .portfolio-buttons {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 1rem;
-        margin-top: 1.5rem;
-         justify-content: center;
-    }
-
-    .portfolio-button {
-        display: inline-block;
-         padding: 0.75rem 1.5rem;
-        font-size: 1.1rem;
-        font-weight: bold;
-        color: white;
-        background-color: var(--primary);
-        border: none;
-        border-radius: 8px;
-        text-decoration: none;
-        box-shadow: 0 4px 10px rgba(0,0,0,0.15);
-        transition: background-color 0.3s ease, transform 0.2s;
-        min-width: 200px;
-         text-align: center;
-    }
-
-    .portfolio-button:hover {
-        background-color: var(--secondary);
-        transform: translateY(-2px);
-    }
-     #portfolio {
-        text-align: center;
-    }
-
-  </style>
+  <title>ธนัตถ์ มีมาก | Portfolio นักศึกษาสายเทคโนโลยี</title>
+  <meta name="description" content="พอร์ตฟอลิโอของธนัตถ์ มีมาก นักศึกษาสายเทคโนโลยี รวมผลงาน ทักษะ และผลงานจากการแข่งขัน" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-  <header>
-    <h1>สวัดดีนผู้ชมและคณะกรรมการทุกท่านครับ😘</h1>
-    <h2>นี่คือเว็บไซต์ที่ <span class="highlight-name">นายธนัตถ์ มีมาก</span> จัดทำขึ้นเพื่อสะสมผลงานต่างๆ</h2>
-    <nav>
-      <a href="#about">เกี่ยวกับฉัน</a>
-      <a href="#portfolio">ผลงาน</a>
-      <a href="#contact">ติดต่อ</a>
-    </nav>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">TM<span>.</span>dev</a>
+      <ul class="nav-links">
+        <li><a href="index.html">หน้าแรก</a></li>
+        <li><a href="index.html#about">เกี่ยวกับฉัน</a></li>
+        <li><a href="index.html#skills">ทักษะ</a></li>
+        <li><a href="portfolio.html">ผลงาน</a></li>
+        <li><a href="competition.html">การแข่งขัน</a></li>
+        <li><a href="index.html#contact">ติดต่อ</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="เปิดเมนู">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== Hero ===== -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-text">
+        <p class="eyebrow">Welcome to my portfolio</p>
+        <h1 class="hero-title">สวัสดีครับ ผม<br /><span class="gradient-text">ธนัตถ์ มีมาก</span></h1>
+        <p class="hero-role">ผมคือ <span data-typing='["นักศึกษาสายเทคโนโลยี", "Web Developer", "นักพัฒนาแอปพลิเคชัน", "นักแก้ปัญหาด้วยโค้ด"]'></span><span class="cursor">&nbsp;</span></p>
+        <p class="hero-desc">
+          นักศึกษาที่หลงใหลในการสร้างสรรค์เทคโนโลยี ตั้งแต่การพัฒนาเว็บไซต์ แอปพลิเคชัน
+          ไปจนถึงการแก้ปัญหาด้วยโค้ด มุ่งมั่นเรียนรู้สิ่งใหม่และลงมือทำจริงอยู่เสมอ
+        </p>
+        <div class="btn-row">
+          <a href="portfolio.html" class="btn btn-primary">ดูผลงานของฉัน</a>
+          <a href="index.html#contact" class="btn btn-outline">ติดต่อฉัน</a>
+        </div>
+        <div class="hero-socials">
+          <a href="mailto:tanatmeemark@gmail.com" title="Email">✉️</a>
+          <a href="https://github.com/tanat53" target="_blank" rel="noopener" title="GitHub">🐙</a>
+          <a href="https://drive.google.com/drive/folders/1wPR246CbBHSWJXt6bJeEN-ILaXoAk96-?usp=drive_link" target="_blank" rel="noopener" title="Google Drive">📁</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="avatar-ring">
+          <div class="avatar-inner" style="background-image:url('background-869586_1920.png');"></div>
+        </div>
+        <div class="floating-badge b1">💻 Coding</div>
+        <div class="floating-badge b2">🚀 Building</div>
+        <div class="floating-badge b3">🎯 Learning</div>
+      </div>
+    </div>
+
+    <div class="scroll-cue">
+      เลื่อนลง
+      <div class="dot"></div>
+    </div>
   </header>
 
-  <section id="about">
-    <h2>เกี่ยวกับฉัน</h2>
-    <p>แนะนำตัวโดยย่อ เช่น อายุ การศึกษา ความถนัด ความสนใจ</p>
-  </section>
+  <!-- ===== About ===== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">About Me</p>
+        <h2>เกี่ยวกับฉัน</h2>
+        <p>เรื่องราวสั้น ๆ เกี่ยวกับตัวผมและเส้นทางสายเทคโนโลยี</p>
+      </div>
 
-  <section id="portfolio">
-  <h2>ผลงาน</h2>
-  <p>คลิกปุ่มด้านล่างเพื่อเลือกชมผลงาน</p>
-  <div class="portfolio-buttons">
-    <a href="portfolio.html" class="portfolio-button">ผลงานทั้งหมด</a>
-    <a href="competition.html" class="portfolio-button">ผลงานจากการแข่งขัน</a>
-    <a href="https://drive.google.com/drive/folders/1wPR246CbBHSWJXt6bJeEN-ILaXoAk96-?usp=drive_link" target="_blank" class="portfolio-button">Google Drive</a>
+      <div class="about-grid">
+        <div class="about-card reveal">
+          <h3>ข้อมูลโดยย่อ</h3>
+          <ul class="fact-list">
+            <li><b>ชื่อ:</b> นายธนัตถ์ มีมาก</li>
+            <li><b>สถานะ:</b> นักศึกษาสายเทคโนโลยี</li>
+            <li><b>สถาบัน:</b> [ใส่ชื่อสถาบันของคุณ]</li>
+            <li><b>สาขา:</b> [ใส่สาขาที่เรียน เช่น เทคโนโลยีสารสนเทศ]</li>
+            <li><b>อีเมล:</b> tanatmeemark@gmail.com</li>
+            <li><b>ที่อยู่:</b> ประเทศไทย</li>
+          </ul>
+        </div>
+
+        <div class="about-card reveal">
+          <h3>แนะนำตัว</h3>
+          <p>
+            ผมเป็นนักศึกษาสายเทคโนโลยีที่สนใจในการพัฒนาซอฟต์แวร์และเว็บไซต์
+            ชอบเรียนรู้เครื่องมือและภาษาโปรแกรมใหม่ ๆ อยู่เสมอ
+            มีประสบการณ์ทำโปรเจกต์ทั้งงานเดี่ยวและงานกลุ่ม
+            รวมถึงเข้าร่วมการแข่งขันด้านเทคโนโลยีเพื่อพัฒนาทักษะของตัวเอง
+          </p>
+          <p>
+            เป้าหมายของผมคือการเป็นนักพัฒนาซอฟต์แวร์มืออาชีพ
+            ที่สามารถสร้างสรรค์ผลงานที่มีประโยชน์และแก้ปัญหาได้จริง
+            พร้อมเปิดรับโอกาสในการฝึกงานและร่วมงานกับทีมที่มีใจรักในเทคโนโลยีเช่นเดียวกัน
+          </p>
+          <div class="btn-row">
+            <a href="portfolio.html" class="btn btn-outline">ดูผลงานทั้งหมด</a>
+          </div>
+        </div>
+      </div>
     </div>
-    </section>
-
-  <section id="contact">
-    <h2>ติดต่อ</h2>
-    <p>อีเมล: your@email.com</p>
-    <p>เบอร์โทร: 08x-xxx-xxxx</p>
-    <p>Line / IG / Facebook: [ใส่ลิงก์]</p>
   </section>
 
-  <footer>
-    <p>&copy; 2025 [ชื่อของคุณ] พอร์ตฟอลิโอ</p>
+  <!-- ===== Skills ===== -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Skills</p>
+        <h2>ทักษะความสามารถ</h2>
+        <p>ทักษะทางเทคนิคและเครื่องมือที่ใช้งานเป็นประจำ</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <div class="icon">🌐</div>
+          <h3>HTML / CSS / JavaScript</h3>
+          <div class="skill-bar"><span style="--level:88%"></span></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="icon">🐍</div>
+          <h3>Python</h3>
+          <div class="skill-bar"><span style="--level:80%"></span></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="icon">☕</div>
+          <h3>Java</h3>
+          <div class="skill-bar"><span style="--level:65%"></span></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="icon">🗄️</div>
+          <h3>SQL / Database</h3>
+          <div class="skill-bar"><span style="--level:70%"></span></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="icon">🎨</div>
+          <h3>UI / UX Design</h3>
+          <div class="skill-bar"><span style="--level:75%"></span></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="icon">🔧</div>
+          <h3>Git & GitHub</h3>
+          <div class="skill-bar"><span style="--level:82%"></span></div>
+        </div>
+      </div>
+
+      <div class="tool-tags reveal">
+        <span>VS Code</span>
+        <span>Figma</span>
+        <span>Canva</span>
+        <span>Node.js</span>
+        <span>MySQL</span>
+        <span>Google Workspace</span>
+        <span>Microsoft Office</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Featured Portfolio Preview ===== -->
+  <section id="portfolio" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Portfolio</p>
+        <h2>ผลงานของฉัน</h2>
+        <p>ตัวอย่างผลงานและโปรเจกต์ที่ผ่านมา คลิกเพื่อดูรายละเอียดทั้งหมด</p>
+      </div>
+
+      <div class="grid-cards">
+        <div class="card reveal">
+          <div class="card-thumb">💻</div>
+          <div class="card-body">
+            <h3>เว็บไซต์ Portfolio ส่วนตัว</h3>
+            <p>เว็บไซต์นำเสนอผลงานส่วนตัว ออกแบบและพัฒนาด้วย HTML, CSS และ JavaScript</p>
+            <div class="card-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </div>
+        <div class="card reveal">
+          <div class="card-thumb">📱</div>
+          <div class="card-body">
+            <h3>โปรเจกต์แอปพลิเคชัน</h3>
+            <p>ตัวอย่างแอปพลิเคชันที่พัฒนาขึ้นระหว่างการเรียน หรือกิจกรรมนอกห้องเรียน</p>
+            <div class="card-tags"><span>App</span><span>UI/UX</span></div>
+          </div>
+        </div>
+        <div class="card reveal">
+          <div class="card-thumb">🏆</div>
+          <div class="card-body">
+            <h3>ผลงานจากการแข่งขัน</h3>
+            <p>รวมผลงานและรางวัลจากการเข้าร่วมแข่งขันด้านเทคโนโลยีต่าง ๆ</p>
+            <div class="card-tags"><span>Competition</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="btn-row reveal" style="margin-top:2.5rem; justify-content:center;">
+        <a href="portfolio.html" class="btn btn-primary">ดูผลงานทั้งหมด</a>
+        <a href="competition.html" class="btn btn-outline">ผลงานจากการแข่งขัน</a>
+        <a href="https://drive.google.com/drive/folders/1wPR246CbBHSWJXt6bJeEN-ILaXoAk96-?usp=drive_link" target="_blank" class="btn btn-outline">Google Drive</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>ติดต่อฉัน</h2>
+        <p>สนใจร่วมงาน ให้โอกาสฝึกงาน หรือพูดคุยเรื่องเทคโนโลยี ทักมาได้เลยครับ</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <h3>ช่องทางติดต่อ</h3>
+          <ul class="contact-info-list">
+            <li><span class="icon">✉️</span> <a href="mailto:tanatmeemark@gmail.com">tanatmeemark@gmail.com</a></li>
+            <li><span class="icon">📞</span> <span>[ใส่เบอร์โทรของคุณ]</span></li>
+            <li><span class="icon">💬</span> <span>Line: [ใส่ Line ID]</span></li>
+            <li><span class="icon">📸</span> <span>Instagram: [ใส่ลิงก์ IG]</span></li>
+            <li><span class="icon">📘</span> <span>Facebook: [ใส่ลิงก์ Facebook]</span></li>
+            <li><span class="icon">🐙</span> <a href="https://github.com/tanat53" target="_blank" rel="noopener">github.com/tanat53</a></li>
+          </ul>
+        </div>
+
+        <div class="contact-card reveal">
+          <h3>ส่งข้อความถึงฉัน</h3>
+          <form id="contact-form">
+            <div class="form-field">
+              <label for="name">ชื่อ - นามสกุล</label>
+              <input type="text" id="name" name="name" placeholder="กรอกชื่อของคุณ" required />
+            </div>
+            <div class="form-field">
+              <label for="email">อีเมล</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-field">
+              <label for="message">ข้อความ</label>
+              <textarea id="message" name="message" rows="4" placeholder="พิมพ์ข้อความของคุณที่นี่..." required></textarea>
+            </div>
+            <p class="form-note">* ฟอร์มนี้เป็นตัวอย่างสำหรับหน้าเว็บแบบ static ยังไม่เชื่อมต่อระบบส่งอีเมลจริง</p>
+            <button type="submit" class="btn btn-primary">ส่งข้อความ</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-socials">
+        <a class="footer-icon" href="mailto:tanatmeemark@gmail.com" title="Email">✉️</a>
+        <a class="footer-icon" href="https://github.com/tanat53" target="_blank" rel="noopener" title="GitHub">🐙</a>
+        <a class="footer-icon" href="https://drive.google.com/drive/folders/1wPR246CbBHSWJXt6bJeEN-ILaXoAk96-?usp=drive_link" target="_blank" rel="noopener" title="Google Drive">📁</a>
+      </div>
+      <p>&copy; <span data-year></span> ธนัตถ์ มีมาก — สร้างด้วย HTML, CSS และ JavaScript</p>
+    </div>
   </footer>
+
+  <script src="assets/js/script.js"></script>
 </body>
 </html>
