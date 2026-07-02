@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ผลงานจากการแข่งขัน | Tanat Meemark</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #070b14;
+      --card: rgba(255, 255, 255, 0.04);
+      --card-border: rgba(120, 200, 255, 0.14);
+      --cyan: #38e8ff;
+      --violet: #8b7bff;
+      --pink: #ff6ec7;
+      --gold: #fada7a;
+      --text: #e8eefb;
+      --muted: #93a3c0;
+      --mono: "JetBrains Mono", monospace;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Prompt", sans-serif;
+      background:
+        radial-gradient(1000px 500px at 85% -10%, rgba(250,218,122,0.08), transparent 60%),
+        radial-gradient(800px 500px at 0% 30%, rgba(56,232,255,0.07), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    .nav {
+      position: sticky; top: 0; z-index: 10;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0.9rem 6vw;
+      background: rgba(7, 11, 20, 0.72);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(120, 200, 255, 0.1);
+    }
+    .nav a { color: var(--muted); text-decoration: none; font-size: 0.92rem; transition: color 0.25s; }
+    .nav a:hover { color: var(--cyan); }
+    .nav .logo { font-family: var(--mono); font-weight: 600; color: var(--text); }
+    .nav .logo span { color: var(--cyan); }
+
+    main { max-width: 900px; margin: 0 auto; padding: 4rem 6vw; }
+    .section-tag { font-family: var(--mono); color: var(--cyan); font-size: 0.8rem; letter-spacing: 0.15em; text-transform: uppercase; }
+    .section-tag::before { content: "// "; color: var(--pink); }
+    h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 0.4rem 0 0.8rem; }
+    p.lead { color: var(--muted); font-weight: 300; margin-bottom: 3rem; max-width: 40rem; }
+
+    /* timeline */
+    .timeline { position: relative; padding-left: 2rem; }
+    .timeline::before {
+      content: "";
+      position: absolute; left: 8px; top: 6px; bottom: 6px;
+      width: 2px;
+      background: linear-gradient(180deg, var(--cyan), var(--violet), var(--pink));
+      opacity: 0.5;
+    }
+    .entry { position: relative; margin-bottom: 2rem; }
+    .entry::before {
+      content: "";
+      position: absolute; left: -1.72rem; top: 0.55rem;
+      width: 12px; height: 12px; border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 12px var(--cyan);
+    }
+    .entry .card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 1.4rem 1.6rem;
+      transition: transform 0.25s, border-color 0.25s;
+    }
+    .entry .card:hover { transform: translateX(6px); border-color: rgba(250,218,122,0.45); }
+    .entry .year { font-family: var(--mono); font-size: 0.78rem; color: var(--gold); letter-spacing: 0.08em; }
+    .entry h3 { font-size: 1.08rem; margin: 0.3rem 0 0.4rem; }
+    .entry p { color: var(--muted); font-size: 0.9rem; font-weight: 300; line-height: 1.7; }
+    .award {
+      display: inline-block;
+      font-size: 0.78rem; font-weight: 500;
+      color: #1a1405;
+      background: linear-gradient(90deg, var(--gold), #ffca4b);
+      padding: 0.28rem 0.75rem; border-radius: 999px;
+      margin-top: 0.7rem;
+    }
+    .back {
+      display: inline-block; margin-top: 2rem;
+      color: var(--cyan); text-decoration: none; font-family: var(--mono); font-size: 0.9rem;
+    }
+    .back:hover { text-decoration: underline; }
+    footer { text-align: center; padding: 2rem; color: var(--muted); font-family: var(--mono); font-size: 0.78rem; border-top: 1px solid rgba(120,200,255,0.08); }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <a class="logo" href="index.html">&lt;tanat<span>.dev</span> /&gt;</a>
+    <a href="index.html">← กลับหน้าหลัก</a>
+  </nav>
+
+  <main>
+    <div class="section-tag">competitions</div>
+    <h1>ผลงานจากการแข่งขัน 🏆</h1>
+    <p class="lead">เส้นทางการแข่งขันและรางวัลที่ได้รับ — แก้ไขรายการด้านล่างเพื่อใส่ผลงานจริงของคุณได้เลย</p>
+
+    <div class="timeline">
+      <div class="entry">
+        <div class="card">
+          <div class="year">25XX</div>
+          <h3>[ชื่อการแข่งขัน เช่น การแข่งขันทักษะคอมพิวเตอร์]</h3>
+          <p>อธิบายสั้น ๆ ว่าแข่งอะไร จัดโดยใคร และคุณมีบทบาทอะไรในทีม</p>
+          <span class="award">🥇 รางวัลชนะเลิศ</span>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="card">
+          <div class="year">25XX</div>
+          <h3>[ชื่อการแข่งขัน เช่น Hackathon / Coding Contest]</h3>
+          <p>อธิบายสั้น ๆ ว่าแข่งอะไร จัดโดยใคร และคุณมีบทบาทอะไรในทีม</p>
+          <span class="award">🥈 รองชนะเลิศอันดับ 1</span>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="card">
+          <div class="year">25XX</div>
+          <h3>[ชื่อการแข่งขัน]</h3>
+          <p>อธิบายสั้น ๆ ว่าแข่งอะไร จัดโดยใคร และคุณมีบทบาทอะไรในทีม</p>
+          <span class="award">🎖️ เข้าร่วมการแข่งขัน</span>
+        </div>
+      </div>
+    </div>
+
+    <a class="back" href="index.html">← กลับหน้าหลัก</a>
+  </main>
+
+  <footer>&copy; 2026 Tanat Meemark</footer>
+</body>
+</html>

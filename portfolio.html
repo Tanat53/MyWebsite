@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ผลงานทั้งหมด | Tanat Meemark</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #070b14;
+      --card: rgba(255, 255, 255, 0.04);
+      --card-border: rgba(120, 200, 255, 0.14);
+      --cyan: #38e8ff;
+      --violet: #8b7bff;
+      --pink: #ff6ec7;
+      --text: #e8eefb;
+      --muted: #93a3c0;
+      --mono: "JetBrains Mono", monospace;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Prompt", sans-serif;
+      background:
+        radial-gradient(1000px 500px at 85% -10%, rgba(139,123,255,0.12), transparent 60%),
+        radial-gradient(800px 500px at 0% 30%, rgba(56,232,255,0.07), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    .nav {
+      position: sticky; top: 0; z-index: 10;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0.9rem 6vw;
+      background: rgba(7, 11, 20, 0.72);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(120, 200, 255, 0.1);
+    }
+    .nav a { color: var(--muted); text-decoration: none; font-size: 0.92rem; transition: color 0.25s; }
+    .nav a:hover { color: var(--cyan); }
+    .nav .logo { font-family: var(--mono); font-weight: 600; color: var(--text); }
+    .nav .logo span { color: var(--cyan); }
+
+    main { max-width: 1100px; margin: 0 auto; padding: 4rem 6vw; }
+    .section-tag { font-family: var(--mono); color: var(--cyan); font-size: 0.8rem; letter-spacing: 0.15em; text-transform: uppercase; }
+    .section-tag::before { content: "// "; color: var(--pink); }
+    h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 0.4rem 0 0.8rem; }
+    p.lead { color: var(--muted); font-weight: 300; margin-bottom: 2.5rem; max-width: 40rem; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 1.2rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+    }
+    .card:hover { transform: translateY(-6px); border-color: rgba(56,232,255,0.4); box-shadow: 0 14px 40px rgba(0,0,0,0.45); }
+    .thumb {
+      height: 150px;
+      display: grid; place-items: center;
+      font-size: 2.6rem;
+      background: linear-gradient(135deg, rgba(56,232,255,0.12), rgba(139,123,255,0.14), rgba(255,110,199,0.1));
+      border-bottom: 1px solid var(--card-border);
+    }
+    .card-body { padding: 1.3rem; }
+    .card h3 { font-size: 1.05rem; margin-bottom: 0.4rem; }
+    .card p { color: var(--muted); font-size: 0.88rem; font-weight: 300; line-height: 1.7; }
+    .chip {
+      display: inline-block;
+      font-family: var(--mono); font-size: 0.72rem;
+      color: var(--cyan);
+      background: rgba(56,232,255,0.07);
+      border: 1px solid rgba(56,232,255,0.22);
+      padding: 0.25rem 0.6rem; border-radius: 999px;
+      margin-top: 0.8rem; margin-right: 0.3rem;
+    }
+    .back {
+      display: inline-block; margin-top: 3rem;
+      color: var(--cyan); text-decoration: none; font-family: var(--mono); font-size: 0.9rem;
+    }
+    .back:hover { text-decoration: underline; }
+    footer { text-align: center; padding: 2rem; color: var(--muted); font-family: var(--mono); font-size: 0.78rem; border-top: 1px solid rgba(120,200,255,0.08); }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <a class="logo" href="index.html">&lt;tanat<span>.dev</span> /&gt;</a>
+    <a href="index.html">← กลับหน้าหลัก</a>
+  </nav>
+
+  <main>
+    <div class="section-tag">all_projects</div>
+    <h1>ผลงานทั้งหมด 📁</h1>
+    <p class="lead">รวมผลงานและโปรเจกต์ต่าง ๆ ที่ผมได้ลงมือทำ — สามารถแก้ไขการ์ดด้านล่างเพื่อใส่ผลงานจริงของคุณได้เลย</p>
+
+    <div class="grid">
+      <div class="card">
+        <div class="thumb">🌐</div>
+        <div class="card-body">
+          <h3>เว็บไซต์พอร์ตฟอลิโอ 3D</h3>
+          <p>เว็บไซต์สะสมผลงานส่วนตัว พร้อมโมเดล 3D อินเทอร์แอคทีฟ</p>
+          <span class="chip">HTML/CSS</span><span class="chip">Three.js</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="thumb">🤖</div>
+        <div class="card-body">
+          <h3>[ชื่อโปรเจกต์ของคุณ]</h3>
+          <p>ใส่คำอธิบายสั้น ๆ ว่าโปรเจกต์นี้ทำอะไร ใช้เทคโนโลยีอะไร</p>
+          <span class="chip">Python</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="thumb">📱</div>
+        <div class="card-body">
+          <h3>[ชื่อโปรเจกต์ของคุณ]</h3>
+          <p>ใส่คำอธิบายสั้น ๆ ว่าโปรเจกต์นี้ทำอะไร ใช้เทคโนโลยีอะไร</p>
+          <span class="chip">App</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="thumb">🎮</div>
+        <div class="card-body">
+          <h3>[ชื่อโปรเจกต์ของคุณ]</h3>
+          <p>ใส่คำอธิบายสั้น ๆ ว่าโปรเจกต์นี้ทำอะไร ใช้เทคโนโลยีอะไร</p>
+          <span class="chip">Game</span>
+        </div>
+      </div>
+    </div>
+
+    <a class="back" href="index.html">← กลับหน้าหลัก</a>
+  </main>
+
+  <footer>&copy; 2026 Tanat Meemark</footer>
+</body>
+</html>
